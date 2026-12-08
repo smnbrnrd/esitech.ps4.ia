@@ -279,8 +279,8 @@ s.t. $L(\hat{y}, y) > 0$ measures the extent to which the prediction $\hat{y}$ i
     - Quadratic loss or mean squared error (MSE) for regression: $$L(\hat{y}, y) = (\hat{y} - y)^2$$
     - 0/1 loss for classification:
         $$L(\hat{y}, y) = \begin{cases}
-        1 &\text{if } h(\mathbf{x}) = y \\\\
-        0 &\text{otherwise}
+        0 &\text{if } h(\mathbf{x}) = y \\\\
+        1 &\text{otherwise}
         \end{cases}$$
 
 ---
